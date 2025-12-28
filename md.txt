@@ -1,0 +1,34 @@
+# Study Tracker (Final Project for CS50x)
+
+This is my final project for CS50x: a simple and functional Study Tracker built with Flask and SQLite.
+The app allows users to:
+
+- Add study sessions
+- View all recorded sessions
+- See the total hours studied
+- Delete sessions
+
+The project is lightweight, clean, and easy to run.
+
+## Features
+
+- Add study sessions with:
+  - Subject
+  - Duration (hours)
+  - Date
+- Display all sessions in a list
+- Calculate and show total study hours
+- Delete sessions with one click
+- Fully persistent using SQLite
+
+## Technologies Used
+
+- Python
+- Flask
+- SQLAlchemy
+- HTML (Jinja2 templates)
+- SQLite
+
+## How to Run
+
+1. Create a virtual environment:
